@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متابعة الأطفال مع الأهالي — المنصة الدينية للأطفال الإسماعيليين</title>
+<meta name="description" content="متابعة الأطفال مع الأهالي: سجّل أطفالك وتابع تقدمهم في حفظ الصحيفة والصلاة واللغة العربية، واقرأ ملخص الأسبوع. كل البيانات على جهازك فقط.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f5c46">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+body{font-family:'Noto Naskh Arabic',system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow);margin-top:18px}
+.form-card form{display:grid;gap:14px}
+.form-card label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.95rem}
+.form-card input,.form-card select{border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;font-family:inherit;font-size:1rem}
+.child-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);margin-top:18px}
+.child-card h3{margin-top:0;color:var(--green2)}
+.track{margin-top:14px}
+.track-label{display:flex;justify-content:space-between;font-weight:700}
+.levels{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.level-btn{border:1.5px solid var(--line);background:var(--sand);border-radius:999px;padding:8px 16px;cursor:pointer;font-family:inherit;font-size:.95rem}
+.level-btn.active{background:var(--green);color:#fff;border-color:var(--green)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="index.html"><b>المنصة الدينية</b> للأطفال الإسماعيليين<span class="brand-sub">علّموا أطفالكم الإسلام — بالعربية البسيطة</span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="library.html">المكتبة</a>
+      <a href="calendar.html">التقويم الفاطمي</a>
+      <a href="teachers.html">المعلمون والمعلمات</a>
+      <a href="parents.html">متابعة الأطفال</a>
+    </nav>
+    <a class="lang-switch" href="ur/parents.html">اردو</a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة">القائمة</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-in">
+    <span class="pill">للوالدين — تابعوا أطفالكم خطوة خطوة</span>
+    <h1>متابعة الأطفال مع الأهالي</h1>
+    <p class="hero-sub">سجّل أطفالك هنا، وتابع تقدم كل طفل في ثلاثة مسارات: حفظ الصحيفة، والصلاة، واللغة العربية. واقرأ في نهاية الأسبوع ملخصًا بسيطًا عما أنجزه كل طفل.</p>
+    <p class="hero-line">كل البيانات محفوظة على جهازك أنت فقط — لا حسابات، ولا خادم، ولا أحد يرى أطفالك.</p>
+  </div>
+</section>
+
+<section class="section" id="add">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">أضف طفلًا</span>
+      <h2>سجّل طفلك</h2>
+      <p>نكتب الاسم والعمر فقط — لا نطلب أي بيانات أخرى.</p>
+    </div>
+    <div class="form-card">
+      <form id="childForm">
+        <label>اسم الطفل
+          <input type="text" id="chName" required maxlength="60" placeholder="مثال: أحمد">
+        </label>
+        <label>العمر (بالسنوات)
+          <input type="number" id="chAge" required min="3" max="16" placeholder="مثال: 8">
+        </label>
+        <button class="btn btn-primary" type="submit">أضف الطفل</button>
+        <p class="form-msg" id="chMsg"></p>
+      </form>
+    </div>
+    <div id="childrenList"></div>
+  </div>
+</section>
+
+<section class="section alt" id="summary">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">ملخص الأسبوع</span>
+      <h2>ماذا أنجز أطفالك هذا الأسبوع؟</h2>
+      <p>هذا الملخص يُكتب تلقائيًا من المستويات التي حددتها لكل طفل، ويقترح عليك ما يتدرب عليه كل طفل هذا الأسبوع.</p>
+    </div>
+    <div class="note-box" id="weeklySummary">
+      <p>أضف طفلًا أولًا، وحدد مستواه في كل مسار، وسيظهر ملخص الأسبوع هنا.</p>
+    </div>
+    <div class="card placeholder" style="margin-top:18px">
+      <span class="tag">يكمله العلماء</span>
+      <h3>مستويات الحفظ والصلاة يحددها العلماء والمعلمون</h3>
+      <p>المستويات هنا عامة (لم يبدأ، بدأ، يتقدم، جيد، ممتاز). أما ما يُحفظ من الصحيفة بالضبط، وخطوات الصلاة التي يتعلمها الطفل، فيحددها العلماء والمعلمون، وليست مكتوبة هنا.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p><b>المنصة الدينية للأطفال الإسماعيليين</b> — لتعليم الأطفال الإسلام، بالعربية البسيطة.</p>
+    <p>هذه المنصة مجانية. محتواها للأطفال، ونرجو من الوالدين أن يراجعوا المحتوى بأنفسهم.</p>
+    <p><a href="index.html">الرئيسية</a> • <a href="calendar.html">التقويم الفاطمي</a> • <a href="teachers.html">المعلمون والمعلمات</a> • <a href="ur/parents.html">اردو</a></p>
+    <p class="muted">© 2026 — المحتوى يكتمل تدريجيًا، بإشراف العلماء.</p>
+  </div>
+</footer>
+<script src="parents.js"></script>
+<script>
+var menuBtn = document.getElementById('menuBtn');
+if (menuBtn) menuBtn.addEventListener('click', function () {
+  document.getElementById('nav').classList.toggle('open');
+});
+</script>
+</body>
+</html>

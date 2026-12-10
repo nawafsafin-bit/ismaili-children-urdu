@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التقويم الفاطمي للأطفال — المنصة الدينية للأطفال الإسماعيليين</title>
+<meta name="description" content="التقويم الفاطمي للأطفال: تاريخ اليوم، وشهور السنة، والمناسبات القادمة — رمضان والعيدان وعرفة وعاشوراء والمولد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f5c46">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+body{font-family:'Noto Naskh Arabic',system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
+.cal-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.cal-table th{background:var(--green);color:#fff;padding:10px 4px;font-size:.9rem}
+.cal-table td{border:1px solid var(--line);padding:10px 4px;text-align:center;vertical-align:top}
+.cal-table td b{display:block;font-size:1.15rem;color:var(--green2)}
+.cal-table td small{color:var(--muted);font-size:.8rem}
+.cal-table td.cal-today{background:#ffe9a8}
+.cal-table td.cal-empty{background:var(--sand)}
+.cal-wrap{overflow-x:auto}
+.today-line{font-size:1.3rem;font-weight:700;color:var(--green2)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="index.html"><b>المنصة الدينية</b> للأطفال الإسماعيليين<span class="brand-sub">علّموا أطفالكم الإسلام — بالعربية البسيطة</span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="library.html">المكتبة</a>
+      <a href="calendar.html">التقويم الفاطمي</a>
+      <a href="teachers.html">المعلمون والمعلمات</a>
+      <a href="parents.html">متابعة الأطفال</a>
+    </nav>
+    <a class="lang-switch" href="ur/calendar.html">اردو</a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة">القائمة</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-in">
+    <span class="pill">للأطفال — تعلّم التاريخ الهجري</span>
+    <h1>التقويم الفاطمي للأطفال</h1>
+    <p class="hero-sub">هذا تقويم جماعتنا. هنا تعرف تاريخ اليوم، وشهور السنة، والمناسبات القادمة — رمضان والعيدان وعرفة وعاشوراء والمولد النبوي.</p>
+    <p class="hero-line" id="todayDate">…</p>
+  </div>
+</section>
+
+<section class="section" id="month">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">هذا الشهر</span>
+      <h2 id="monthTitle">…</h2>
+      <p>الأرقام الكبيرة هي أيام الشهر الفاطمي، والأرقام الصغيرة تحتها هي التاريخ الميلادي الموافق. واليوم الحالي ملوّن بالذهبي.</p>
+    </div>
+    <div class="cal-wrap" id="monthGrid"></div>
+    <div class="note-box" style="margin-top:20px">
+      <p>شهور السنة الفاطمية اثنا عشر شهرًا: محرم (30 يومًا)، صفر (29)، ربيع الأول (30)، ربيع الثاني (29)، جمادى الأولى (30)، جمادى الثانية (29)، رجب (30)، شعبان (29)، رمضان (30)، شوال (29)، ذو القعدة (30)، ذو الحجة (29، أو 30 في السنة الكبيسة). وفي كل دورة 30 سنة تكون 11 سنة كبيسة.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="occasions-sec">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">المناسبات القادمة</span>
+      <h2>ماذا يأتي بعد؟</h2>
+      <p>هذه المناسبات مرتبة من الأقرب إلى الأبعد، مع التاريخ الفاطمي والميلادي الموافق.</p>
+    </div>
+    <div class="cards-3" id="occasions"></div>
+    <div class="card placeholder" style="margin-top:18px">
+      <span class="tag">ملاحظة مهمة</span>
+      <h3>هذا التاريخ حسابي، وليس إعلانًا رسميًا</h3>
+      <p>التقويم الفاطمي تقويم حسابي (جدولي) يُحسب بالحساب، لا برؤية الهلال، وقد تختلف بعض الجداول الفاطمية بيوم واحد. إعلان الجماعة هو الذي يحكم في بداية الشهور والمناسبات. ومواقيت الصلاة وأوقات الأذان تُحدَّد بإعلان الجماعة، وليست في هذا التقويم.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p><b>المنصة الدينية للأطفال الإسماعيليين</b> — لتعليم الأطفال الإسلام، بالعربية البسيطة.</p>
+    <p>هذه المنصة مجانية. محتواها للأطفال، ونرجو من الوالدين أن يراجعوا المحتوى بأنفسهم.</p>
+    <p><a href="index.html">الرئيسية</a> • <a href="teachers.html">المعلمون والمعلمات</a> • <a href="parents.html">متابعة الأطفال</a> • <a href="ur/calendar.html">اردو</a></p>
+    <p class="muted">© 2026 — المحتوى يكتمل تدريجيًا، بإشراف العلماء.</p>
+  </div>
+</footer>
+<script src="calendar.js"></script>
+<script>
+var menuBtn = document.getElementById('menuBtn');
+if (menuBtn) menuBtn.addEventListener('click', function () {
+  document.getElementById('nav').classList.toggle('open');
+});
+</script>
+</body>
+</html>
