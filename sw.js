@@ -1,9 +1,25 @@
 // Service worker — Ismaili children's platform (Arabic default, Urdu in ur/)
 // Cache-first for the app shell, network fallback for everything else.
-var CACHE = 'ismaili-children-v1';
+var CACHE = 'ismaili-children-v2';
 var SHELL = [
   'index.html',
   'ur/index.html',
+  'library.html',
+  'ur/library.html',
+  'sahifa.html',
+  'ur/sahifa.html',
+  'daaim.html',
+  'ur/daaim.html',
+  'days.html',
+  'ur/days.html',
+  'ramadan.html',
+  'ur/ramadan.html',
+  'umrah.html',
+  'ur/umrah.html',
+  'sajjadiya.html',
+  'ur/sajjadiya.html',
+  'ali.html',
+  'ur/ali.html',
   'styles.css',
   'app.js',
   'ur/app.js',
