@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المنصة الدينية للأطفال الإسماعيليين — علّموا أطفالكم الإسلام</title>
+<meta name="description" content="المنصة الدينية للأطفال الإسماعيليين: تعليم الأطفال الناطقين بالعربية القرآن وقصص الأنبياء والأخلاق وتاريخ جماعتنا بلغة بسيطة. مجانية وتُستخدم مع الوالدين.">
+<link rel="canonical" href="index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+body{font-family:'Noto Naskh Arabic',system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="#top"><b>المنصة الدينية</b> للأطفال الإسماعيليين<span class="brand-sub">علّموا أطفالكم الإسلام — بالعربية البسيطة</span></a>
+    <nav class="nav" id="nav">
+      <a href="#quran">القرآن</a>
+      <a href="#stories">قصص الأنبياء</a>
+      <a href="#akhlaq">الأخلاق</a>
+      <a href="#days">الأيام الفاضلة</a>
+      <a href="#duas">الأدعية</a>
+      <a href="#history">تاريخنا</a>
+      <a href="#quiz">أسئلة وأجوبة</a>
+      <a href="#parents">للوالدين</a>
+    </nav>
+    <a class="lang-switch" href="../index.html">اردو</a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة">القائمة</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="container hero-in">
+    <span class="pill">للأطفال — مجانًا — مع الوالدين</span>
+    <h1>المنصة الدينية<br>للأطفال الإسماعيليين</h1>
+    <p class="hero-sub">هذه المنصة للأطفال الناطقين بالعربية. هنا يتعلم الأطفال المعنى البسيط لسور القرآن، وقصص الأنبياء، والأخلاق الحسنة، وتاريخ جماعتنا — بكلمات سهلة، قليلًا قليلًا، كل يوم.</p>
+    <p class="hero-line">الصدق، ومساعدة الآخرين، واحترام الكبار — هذا هو ديننا.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#quran">ابدأ من القرآن</a>
+      <a class="btn btn-ghost" href="#quiz">العب لعبة الأسئلة</a>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<section class="section" id="search">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">بحث</span>
+      <h2>ابحث في المنصة</h2>
+      <p>اكتب كلمة مثل «نوح» أو «الصدق» أو «نجران»، وشاهد أين وردت.</p>
+    </div>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="ابحث…" aria-label="ابحث">
+      <button class="btn btn-primary" id="searchBtn" type="button">بحث</button>
+    </div>
+    <div class="results" id="searchResults"></div>
+  </div>
+</section>
+
+<!-- QURAN -->
+<section class="section alt" id="quran">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">القرآن</span>
+      <h2>سورتان من القرآن</h2>
+      <p>مع كل سورة النص العربي ومعناها البسيط، ليقرأ الطفل ويفهم.</p>
+    </div>
+    <div class="cards-3">
+      <div class="card">
+        <span class="tag">سورة الفاتحة</span>
+        <h3>سورة الفاتحة — أول سورة في القرآن</h3>
+        <p class="quran-ar arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ﴿١﴾ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمَٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾</p>
+        <p><b>المعنى البسيط:</b> نبدأ باسم الله الرحمن الرحيم. الحمد كله لله رب كل العالمين. الله رحيم بنا، وهو مالك يوم الحساب. نعبد الله وحده ونستعين به وحده. يا رب، اهدنا إلى الطريق المستقيم — طريق الذين أنعمت عليهم، لا طريق الذين غضبت عليهم ولا طريق الضالين.</p>
+      </div>
+      <div class="card">
+        <span class="tag">سورة الإخلاص</span>
+        <h3>سورة الإخلاص — الله واحد</h3>
+        <p class="quran-ar arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br>قُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴿٤﴾</p>
+        <p><b>المعنى البسيط:</b> قل: الله واحد لا شريك له. الله هو الذي نحتاجه جميعًا ولا يحتاج أحدًا. لم يلد ولم يولد، وليس له مثيل.</p>
+      </div>
+      <div class="card placeholder">
+        <span class="tag">يكمله العلماء</span>
+        <h3>هذا القسم يكمله العلماء</h3>
+        <p>سور أخرى وتلاوتها ومعانيها ستضاف هنا بإشراف العلماء والأساتذة. وحتى يكتمل هذا القسم، يبدأ الوالدان مع أطفالهما بالسورتين أعلاه.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPHETS STORIES -->
+<section class="section" id="stories">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">قصص الأنبياء</span>
+      <h2>قصص الأنبياء</h2>
+      <p>أرسل الله أنبياءه ليهدوا الناس إلى الطريق المستقيم. هذه القصص مشهورة وبسيطة، يقرؤها الأطفال مع والديهم.</p>
+    </div>
+    <div class="cards-3">
+      <div class="card">
+        <span class="tag">النبي آدم عليه السلام</span>
+        <h3>أول إنسان</h3>
+        <p>آدم عليه السلام هو أول إنسان. خلقه الله وعلّمه أسماء الأشياء. قصته تعلمنا أن الإنسان مخلوق من مخلوقات الله، وعليه أن يشكر الله.</p>
+      </div>
+      <div class="card">
+        <span class="tag">النبي نوح عليه السلام</span>
+        <h3>نبي السفينة</h3>
+        <p>دعا نوح عليه السلام قومه إلى الله، وبنى سفينة كبيرة بأمر الله. ولما جاء الطوفان نجا من ركب السفينة. قصته تعلمنا الصبر والتوكل على الله.</p>
+      </div>
+      <div class="card">
+        <span class="tag">النبي إبراهيم عليه السلام</span>
+        <h3>خليل الله</h3>
+        <p>أخبر إبراهيم عليه السلام الناس أن الله واحد وأن عبادة الأصنام خطأ، وبنى الكعبة مع ابنه إسماعيل عليه السلام. قصته تعلمنا طاعة الله.</p>
+      </div>
+      <div class="card">
+        <span class="tag">النبي موسى عليه السلام</span>
+        <h3>النجاة من فرعون</h3>
+        <p>أنقذ موسى عليه السلام قومه بني إسرائيل من ظلم فرعون، وجعل الله لهم طريقًا في البحر فعبروه. قصته تعلمنا أن الله ينصر المظلوم على الظالم.</p>
+      </div>
+      <div class="card">
+        <span class="tag">النبي عيسى عليه السلام</span>
+        <h3>ابن مريم</h3>
+        <p>عيسى عليه السلام ابن مريم عليها السلام، أعطاه الله معجزات ودعا الناس إلى الله. قصته تعلمنا أن الله قادر على كل شيء.</p>
+      </div>
+      <div class="card">
+        <span class="tag">النبي محمد ﷺ</span>
+        <h3>آخر الأنبياء</h3>
+        <p>محمد ﷺ هو آخر الأنبياء، وُلد في مكة ونزل عليه القرآن، وعلّم الناس الصدق والرحمة وحسن الخلق، وهاجر إلى المدينة حيث تأسست أول جماعة للمسلمين.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AKHLAQ -->
+<section class="section alt" id="akhlaq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">الأخلاق</span>
+      <h2>الأخلاق الحسنة</h2>
+      <p>الدين ليس عبادة فقط، حسن الخلق أيضًا دين. هذه الأمور يتذكرها كل طفل كل يوم.</p>
+    </div>
+    <div class="cards-3">
+      <div class="card"><h3>الصدق</h3><p>قل الصدق دائمًا، حتى لو كان صعبًا. الطفل الصادق يكسب ثقة الجميع.</p></div>
+      <div class="card"><h3>مساعدة الآخرين</h3><p>ساعد صديقك، واعتنِ بالصغار، وإذا رأيت أحدًا في ضيق فمدّ له يد العون.</p></div>
+      <div class="card"><h3>احترام الوالدين والكبار</h3><p>اسمع كلام والديك، واشكرهما، وتحدث مع الكبار بأدب.</p></div>
+      <div class="card"><h3>اللطف</h3><p>تعامل بلطف مع الحيوانات والنباتات وكل مخلوق حي. اللطف يجعل القلب لينًا.</p></div>
+      <div class="card"><h3>التسامح</h3><p>إذا أخطأ أحد في حقك فسامحه، وتعلّم أن تعتذر عندما تخطئ.</p></div>
+      <div class="card"><h3>النظافة والترتيب</h3><p>حافظ على نظافة أشيائك، واعمل في وقته، ورتّب غرفتك وكتبك.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLESSED DAYS -->
+<section class="section" id="days">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">الأيام الفاضلة</span>
+      <h2>أيام مباركة في السنة</h2>
+      <p>أيام معروفة في الإسلام، نتذكر فيها الله ونعمل الخير. عن كل يوم سطران بسيطان للأطفال.</p>
+    </div>
+    <div class="cards-3">
+      <div class="card"><h3>يوم الجمعة</h3><p>أفضل أيام الأسبوع، يجتمع المسلمون لصلاة الجمعة في المسجد. في هذا اليوم نكثر من ذكر الله ونعمل الخير.</p></div>
+      <div class="card"><h3>شهر رمضان</h3><p>شهر الصيام، وفيه نزل القرآن. في هذا الشهر نصوم ونقرأ القرآن وندعو الله ونساعد الفقراء.</p></div>
+      <div class="card"><h3>ليلة القدر</h3><p>ليلة في شهر رمضان نزل فيها القرآن. في هذه الليلة ندعو الله ونصلي.</p></div>
+      <div class="card"><h3>عيد الفطر</h3><p>فرحة انتهاء شهر رمضان، نلبس الجديد ونزور الأهل ونعطي الفقراء من طعامنا.</p></div>
+      <div class="card"><h3>عيد الأضحى</h3><p>يوم الأضحية، نتذكر فيه تضحية النبي إبراهيم عليه السلام، ونوزع اللحم على الفقراء.</p></div>
+      <div class="card"><h3>يوم عرفة</h3><p>أعظم أيام الحج، يقف فيه الحجاج في عرفات. في هذا اليوم ندعو الله كثيرًا.</p></div>
+      <div class="card"><h3>العشر الأوائل من ذي الحجة</h3><p>من أفضل أيام السنة، نكثر فيها من الأعمال الصالحة.</p></div>
+      <div class="card placeholder">
+        <span class="tag">يكمله العلماء</span>
+        <h3>هذا القسم يكمله العلماء</h3>
+        <p>أي تفصيلة خاصة بالجماعة في هذه الأيام تضاف هنا بإشراف العلماء. تركنا هذا القسم فارغًا حتى لا نكتب شيئًا خطأ أو ناقصًا.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DUAS -->
+<section class="section alt" id="duas">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">الأدعية</span>
+      <h2>أدعية من القرآن</h2>
+      <p>أدعية معروفة من القرآن الكريم، مع ذكر السورة والآية، ومعناها البسيط.</p>
+    </div>
+    <div class="cards-3">
+      <div class="card">
+        <span class="tag">البقرة 201</span>
+        <h3>دعاء الخير في الدنيا والآخرة</h3>
+        <p class="quran-ar arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
+        <p><b>المعنى البسيط:</b> يا ربنا، أعطنا خيرًا في الدنيا وخيرًا في الآخرة، واحمنا من عذاب النار.</p>
+      </div>
+      <div class="card">
+        <span class="tag">نوح 28</span>
+        <h3>دعاء للوالدين</h3>
+        <p class="quran-ar arabic">رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ</p>
+        <p><b>المعنى البسيط:</b> يا رب، اغفر لي ولوالديّ.</p>
+      </div>
+      <div class="card">
+        <span class="tag">قبل الأكل</span>
+        <h3>قبل أن نأكل</h3>
+        <p class="quran-ar arabic">بِسْمِ اللَّهِ</p>
+        <p><b>المعنى البسيط:</b> نبدأ باسم الله.</p>
+      </div>
+      <div class="card">
+        <span class="tag">قبل النوم</span>
+        <h3>قبل أن ننام</h3>
+        <p class="quran-ar arabic">بِسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا</p>
+        <p><b>المعنى البسيط:</b> باسمك يا الله أنام وباسمك أستيقظ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section class="section" id="history">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">تاريخنا</span>
+      <h2>من نحن؟ — السليمانية الإسماعيلية</h2>
+      <p>هذا تاريخ جماعتنا، كما ورد في كتب التاريخ.</p>
+    </div>
+    <div class="cards-3">
+      <div class="card"><h3>الانفصال — 999هـ / 1592م</h3><p>انفصل السليمانيون الإسماعيليون عن البهرة الداوودية عندما توفي الداعي داود بن عجب شاه واختلفوا على الخلافة. وسُمّيت الجماعة باسم الداعي سليمان بن حسن.</p></div>
+      <div class="card"><h3>الداعي المطلق — عائلة المكرمي</h3><p>زعيم الجماعة الديني يسمى «الداعي المطلق». ومنذ سنة 1677م يأتي الدعاة المطلقون غالبًا من عائلة المكرمي.</p></div>
+      <div class="card"><h3>المقر — نجران، خشيوة</h3><p>مقر الدعوة في نجران. كان المقر أولًا في الجمعة، ثم انتقل إلى حبونا، ومن سنة 1370هـ أصبحت خشيوة مقر الدعوة.</p></div>
+      <div class="card"><h3>دعم قبيلة يام</h3><p>دعمت قبيلة يام الدعوة في نجران وحمتها، وحكم الدعاة نجران بمساعدتها، حتى دخلت نجران في المملكة العربية السعودية سنة 1934م.</p></div>
+      <div class="card"><h3>أين نعيش؟</h3><p>يعيش السليمانيون الإسماعيليون غالبًا في نجران (السعودية) واليمن، وجماعات صغيرة في الهند وباكستان أيضًا.</p></div>
+      <div class="card placeholder"><h3>هذا القسم يكمله العلماء</h3><p>التاريخ التفصيلي للدعوة وقائمة الدعاة والتعاليم الدينية ستضاف هنا بإشراف العلماء. تركنا هذا القسم فارغًا حتى لا نكتب شيئًا خطأ أو ناقصًا.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="section alt" id="quiz">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">لعبة للأطفال</span>
+      <h2>أسئلة وأجوبة — ماذا تعلمت؟</h2>
+      <p>ستة أسئلة، كلها من هذه الصفحة. اختر الإجابة الصحيحة لكل سؤال، وشاهد نتيجتك في النهاية.</p>
+    </div>
+    <div class="quiz-card" id="quizCard">
+      <h3 id="quizQ">السؤال سيظهر هنا</h3>
+      <div id="quizOpts"></div>
+      <p class="quiz-score" id="quizMsg"></p>
+      <p><button class="btn btn-primary" id="quizNext" type="button">السؤال التالي</button></p>
+      <p class="muted" id="quizScore"></p>
+    </div>
+  </div>
+</section>
+
+<!-- PARENTS -->
+<section class="section" id="parents">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">للوالدين</span>
+      <h2>كيف يستخدم الوالدان المنصة مع أطفالهما؟</h2>
+    </div>
+    <div class="note-box">
+      <p>هذه المنصة للأطفال، لكن لا يقرأ الطفل وحده — يجلس الوالدان معه، ويقرآن ويشرحان ويلعبان لعبة الأسئلة.</p>
+    </div>
+    <div class="cards-3">
+      <div class="card"><h3>قليلًا كل يوم</h3><p>اقرؤوا كل يوم قصة أو سورة واحدة. عشر دقائق تكفي. لا تجبروا الطفل، بل علّموه كأنه لعب.</p></div>
+      <div class="card"><h3>اسألوا</h3><p>بعد القصة اسألوا الطفل: ماذا تعلمت؟ وكيف ستطبق هذا في حياتك؟</p></div>
+      <div class="card"><h3>راجعوا</h3><p>محتوى المنصة للأطفال، لكن راجع الوالدان المحتوى بأنفسهما. وما رأيتموه ناقصًا، اسألوا عنه العلماء.</p></div>
+    </div>
+    <div class="card placeholder" style="margin-top:18px">
+      <span class="tag">يكمله العلماء</span>
+      <h3>العبادات والتعاليم الدينية — هذا القسم يكمله العلماء</h3>
+      <p>لم نكتب هنا شيئًا عن الصلاة والصيام والتعاليم الدينية الخاصة بالجماعة، لأن هذه الأمور تُكتب بعد سؤال العلماء فقط. يكتمل هذا القسم عندما يكتبه علماء الجماعة ويوافقون عليه.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p><b>المنصة الدينية للأطفال الإسماعيليين</b> — لتعليم الأطفال الإسلام، بالعربية البسيطة.</p>
+    <p>هذه المنصة مجانية. محتواها للأطفال، ونرجو من الوالدين أن يراجعوا المحتوى بأنفسهم.</p>
+    <p><a href="../admin.html">لوحة المالك</a> • <a href="../index.html">اردو</a></p>
+    <p class="muted">© 2026 — المحتوى يكتمل تدريجيًا، بإشراف العلماء.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
