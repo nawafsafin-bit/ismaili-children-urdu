@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>والدین کے ساتھ بچوں کی نگرانی — اسماعیلی بچوں کا دینی پلیٹ فارم</title>
+<meta name="description" content="والدین کے ساتھ بچوں کی نگرانی: اپنے بچے رجسٹر کریں اور صحیفہ حفظ کرنے، نماز اور عربی زبان میں ان کی پیش رفت دیکھیں، اور ہفتے کا خلاصہ پڑھیں۔ تمام ڈیٹا صرف آپ کے آلے پر۔">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#1f5c46">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+.form-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow);margin-top:18px}
+.form-card form{display:grid;gap:14px}
+.form-card label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.95rem}
+.form-card input,.form-card select{border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;font-family:inherit;font-size:1rem}
+.child-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);margin-top:18px}
+.child-card h3{margin-top:0;color:var(--green2)}
+.track{margin-top:14px}
+.track-label{display:flex;justify-content:space-between;font-weight:700}
+.levels{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.level-btn{border:1.5px solid var(--line);background:var(--sand);border-radius:999px;padding:8px 16px;cursor:pointer;font-family:inherit;font-size:.95rem}
+.level-btn.active{background:var(--green);color:#fff;border-color:var(--green)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="index.html"><b>اسماعیلی بچوں کا</b> دینی پلیٹ فارم<span class="brand-sub">بچوں کو اسلام سکھائیں — سادہ اردو میں</span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">مرکزی صفحہ</a>
+      <a href="library.html">لائبریری</a>
+      <a href="calendar.html">فاطمی کیلنڈر</a>
+      <a href="teachers.html">استاد اور استانیاں</a>
+      <a href="parents.html">بچوں کی نگرانی</a>
+    </nav>
+    <a class="lang-switch" href="../parents.html">العربية</a>
+    <button class="menu-btn" id="menuBtn" aria-label="فہرست">فہرست</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-in">
+    <span class="pill">والدین کے لیے — اپنے بچوں کی قدم بہ قدم نگرانی کریں</span>
+    <h1>والدین کے ساتھ بچوں کی نگرانی</h1>
+    <p class="hero-sub">اپنے بچے یہاں رجسٹر کریں، اور ہر بچے کی تین شعبوں میں پیش رفت دیکھیں: صحیفہ حفظ کرنا، نماز، اور عربی زبان۔ اور ہفتے کے آخر میں ہر بچے نے کیا حاصل کیا، اس کا سادہ خلاصہ پڑھیں۔</p>
+    <p class="hero-line">تمام ڈیٹا صرف آپ کے اپنے آلے پر محفوظ ہے — کوئی اکاؤنٹ نہیں، کوئی سرور نہیں، اور کوئی آپ کے بچوں کو نہیں دیکھتا۔</p>
+  </div>
+</section>
+
+<section class="section" id="add">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">بچہ شامل کریں</span>
+      <h2>اپنے بچے کو رجسٹر کریں</h2>
+      <p>ہم صرف نام اور عمر لکھتے ہیں — کوئی اور ڈیٹا نہیں مانگتے۔</p>
+    </div>
+    <div class="form-card">
+      <form id="childForm">
+        <label>بچے کا نام
+          <input type="text" id="chName" required maxlength="60" placeholder="مثال: احمد">
+        </label>
+        <label>عمر (سالوں میں)
+          <input type="number" id="chAge" required min="3" max="16" placeholder="مثال: 8">
+        </label>
+        <button class="btn btn-primary" type="submit">بچہ شامل کریں</button>
+        <p class="form-msg" id="chMsg"></p>
+      </form>
+    </div>
+    <div id="childrenList"></div>
+  </div>
+</section>
+
+<section class="section alt" id="summary">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">ہفتے کا خلاصہ</span>
+      <h2>آپ کے بچوں نے اس ہفتے کیا حاصل کیا؟</h2>
+      <p>یہ خلاصہ خود بخود ہر بچے کے لیے آپ کے طے کردہ درجوں سے لکھا جاتا ہے، اور بتاتا ہے کہ ہر بچہ اس ہفتے کس چیز کی مشق کرے۔</p>
+    </div>
+    <div class="note-box" id="weeklySummary">
+      <p>پہلے بچہ شامل کریں، ہر شعبے میں اس کا درجہ طے کریں، اور ہفتے کا خلاصہ یہاں ظاہر ہوگا۔</p>
+    </div>
+    <div class="card placeholder" style="margin-top:18px">
+      <span class="tag">علماء مکمل کریں گے</span>
+      <h3>حفظ اور نماز کے درجے علماء اور استاد طے کرتے ہیں</h3>
+      <p>یہاں درجے عام ہیں (شروع نہیں کیا، شروع کیا، آگے بڑھ رہا ہے، اچھا، بہترین)۔ لیکن صحیفہ میں سے بالکل کیا حفظ کرنا ہے، اور نماز کے وہ قدم جو بچہ سیکھتا ہے، یہ علماء اور استاد طے کرتے ہیں، یہاں نہیں لکھے گئے۔</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p><b>اسماعیلی بچوں کا دینی پلیٹ فارم</b> — بچوں کو اسلام سکھائیں، سادہ اردو میں۔</p>
+    <p>یہ پلیٹ فارم مفت ہے۔ اس کا مواد بچوں کے لیے ہے، اور والدین سے گزارش ہے کہ مواد خود پڑھ کر جائزہ لیں۔</p>
+    <p><a href="index.html">مرکزی صفحہ</a> • <a href="calendar.html">فاطمی کیلنڈر</a> • <a href="teachers.html">استاد اور استانیاں</a> • <a href="../parents.html">العربية</a></p>
+    <p class="muted">© 2026 — مواد آہستہ آہستہ مکمل ہو رہا ہے، علماء کی نگرانی میں۔</p>
+  </div>
+</footer>
+<script src="parents.js"></script>
+<script>
+var menuBtn = document.getElementById('menuBtn');
+if (menuBtn) menuBtn.addEventListener('click', function () {
+  document.getElementById('nav').classList.toggle('open');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بچوں کے لیے فاطمی کیلنڈر — اسماعیلی بچوں کا دینی پلیٹ فارم</title>
+<meta name="description" content="بچوں کے لیے فاطمی کیلنڈر: آج کی تاریخ، سال کے مہینے، اور آنے والی مناسبات — رمضان، عیدیں، عرفہ، عاشورا اور میلاد۔">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#1f5c46">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style>
+.cal-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.cal-table th{background:var(--green);color:#fff;padding:10px 4px;font-size:.9rem}
+.cal-table td{border:1px solid var(--line);padding:10px 4px;text-align:center;vertical-align:top}
+.cal-table td b{display:block;font-size:1.15rem;color:var(--green2)}
+.cal-table td small{color:var(--muted);font-size:.8rem}
+.cal-table td.cal-today{background:#ffe9a8}
+.cal-table td.cal-empty{background:var(--sand)}
+.cal-wrap{overflow-x:auto}
+.today-line{font-size:1.3rem;font-weight:700;color:var(--green2)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="index.html"><b>اسماعیلی بچوں کا</b> دینی پلیٹ فارم<span class="brand-sub">بچوں کو اسلام سکھائیں — سادہ اردو میں</span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html">مرکزی صفحہ</a>
+      <a href="library.html">لائبریری</a>
+      <a href="calendar.html">فاطمی کیلنڈر</a>
+      <a href="teachers.html">استاد اور استانیاں</a>
+      <a href="parents.html">بچوں کی نگرانی</a>
+    </nav>
+    <a class="lang-switch" href="../calendar.html">العربية</a>
+    <button class="menu-btn" id="menuBtn" aria-label="فہرست">فہرست</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-in">
+    <span class="pill">بچوں کے لیے — ہجری تاریخ سیکھیں</span>
+    <h1>بچوں کے لیے فاطمی کیلنڈر</h1>
+    <p class="hero-sub">یہ ہماری جماعت کا کیلنڈر ہے۔ یہاں آج کی تاریخ، سال کے مہینے، اور آنے والی مناسبات معلوم کریں — رمضان، عیدیں، عرفہ، عاشورا اور میلاد النبی۔</p>
+    <p class="hero-line" id="todayDate">…</p>
+  </div>
+</section>
+
+<section class="section" id="month">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">اس مہینے</span>
+      <h2 id="monthTitle">…</h2>
+      <p>بڑے نمبر فاطمی مہینے کے دن ہیں، اور نیچے چھوٹے نمبر اس کے مطابق عیسوی تاریخ ہے۔ آج کا دن سنہرے رنگ سے دکھایا گیا ہے۔</p>
+    </div>
+    <div class="cal-wrap" id="monthGrid"></div>
+    <div class="note-box" style="margin-top:20px">
+      <p>فاطمی سال کے بارہ مہینے ہیں: محرم (30 دن)، صفر (29)، ربیع الاول (30)، ربیع الثانی (29)، جمادی الاولٰی (30)، جمادی الثانیہ (29)، رجب (30)، شعبان (29)، رمضان (30)، شوال (29)، ذوالقعدہ (30)، ذوالحجہ (29، یا کبیسہ سال میں 30)۔ ہر 30 سال کے دور میں 11 کبیسہ سال ہوتے ہیں۔</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="occasions-sec">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">آنے والی مناسبات</span>
+      <h2>اس کے بعد کیا آتا ہے؟</h2>
+      <p>یہ مناسبات قریب سے دور تک ترتیب سے ہیں، فاطمی اور عیسوی تاریخ کے ساتھ۔</p>
+    </div>
+    <div class="cards-3" id="occasions"></div>
+    <div class="card placeholder" style="margin-top:18px">
+      <span class="tag">اہم نوٹ</span>
+      <h3>یہ تاریخ حسابی ہے، سرکاری اعلان نہیں</h3>
+      <p>فاطمی کیلنڈر حسابی (جدولی) کیلنڈر ہے، چاند دیکھ کر نہیں بلکہ حساب سے بنتا ہے، اور بعض فاطمی جدول ایک دن کے فرق سے مختلف ہو سکتے ہیں۔ مہینوں اور مناسبات کی شروعات میں جماعت کا اعلان ہی فیصلہ کن ہے۔ نماز کے اوقات اور اذان بھی جماعت کے اعلان سے طے ہوتے ہیں، اس کیلنڈر سے نہیں۔</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p><b>اسماعیلی بچوں کا دینی پلیٹ فارم</b> — بچوں کو اسلام سکھائیں، سادہ اردو میں۔</p>
+    <p>یہ پلیٹ فارم مفت ہے۔ اس کا مواد بچوں کے لیے ہے، اور والدین سے گزارش ہے کہ مواد خود پڑھ کر جائزہ لیں۔</p>
+    <p><a href="index.html">مرکزی صفحہ</a> • <a href="teachers.html">استاد اور استانیاں</a> • <a href="parents.html">بچوں کی نگرانی</a> • <a href="../calendar.html">العربية</a></p>
+    <p class="muted">© 2026 — مواد آہستہ آہستہ مکمل ہو رہا ہے، علماء کی نگرانی میں۔</p>
+  </div>
+</footer>
+<script src="calendar.js"></script>
+<script>
+var menuBtn = document.getElementById('menuBtn');
+if (menuBtn) menuBtn.addEventListener('click', function () {
+  document.getElementById('nav').classList.toggle('open');
+});
+</script>
+</body>
+</html>
