@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مالک کی لوحة — اسماعیلی بچوں کا دینی پلیٹ فارم</title>
+<meta name="description" content="مالک کی لوحة — صرف پلیٹ فارم کے مالک کے لیے: تجاویز، مواد، اور کام کی فہرست۔">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body class="admin-page">
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="index.html"><b>اسماعیلی بچوں کا</b> دینی پلیٹ فارم<span class="brand-sub">مالک کی لوحة • صرف مالک کے لیے</span></a>
+    <div class="top-actions"><a class="btn btn-outline" href="index.html">موقع پر واپس</a></div>
+  </div>
+</header>
+
+<main class="container admin-main">
+  <section id="gate" class="admin-gate">
+    <span class="sec-kicker">مالک کی لوحة</span>
+    <h1>خوش آمدید، پلیٹ فارم کے مالک</h1>
+    <p>یہاں آپ تجاویز دیکھتے ہیں، مواد شامل کرتے ہیں، اور دیکھتے ہیں کہ کون سے حصے ابھی علماء کے مکمل کرنے کے منتظر ہیں۔</p>
+    <div class="admin-note">
+      <b>اہم نوٹ:</b> یہ لوحة صرف اسی براؤزر اور اسی ڈیوائس میں کام کرتی ہے۔ پاس ورڈ اور سارا ڈیٹا آپ کے براؤزر میں محفوظ ہوتا ہے، کسی سرور پر نہیں۔ دوسری ڈیوائس سے کھولنے پر ڈیٹا نظر نہیں آئے گا۔ سرور والا نظام بعد میں بنے گا۔
+    </div>
+    <div id="setPassBox" hidden>
+      <h2>پہلی بار اپنا پاس ورڈ بنائیں</h2>
+      <p class="muted">کم از کم 4 ہندسوں کا پاس ورڈ چنیں، جو صرف آپ کو یاد ہو۔</p>
+      <form id="setPassForm">
+        <label>نیا پاس ورڈ <input type="password" id="newPass" minlength="4" required inputmode="numeric" placeholder="مثال: 2580"></label>
+        <label>دوبارہ لکھیں <input type="password" id="newPass2" minlength="4" required inputmode="numeric" placeholder="دوبارہ لکھیں"></label>
+        <button class="btn btn-primary" type="submit">محفوظ کریں اور لوحة کھولیں</button>
+      </form>
+      <p class="form-msg" id="setPassMsg"></p>
+    </div>
+    <div id="enterPassBox" hidden>
+      <h2>پاس ورڈ لکھ کر لوحة کھولیں</h2>
+      <form id="enterPassForm">
+        <label>پاس ورڈ <input type="password" id="passInput" required inputmode="numeric" placeholder="اپنا پاس ورڈ لکھیں"></label>
+        <button class="btn btn-primary" type="submit">لوحة کھولیں</button>
+      </form>
+      <p class="form-msg" id="passMsg"></p>
+      <p class="muted">پاس ورڈ بھول گئے؟ <button class="link-btn" id="resetPassBtn" type="button">پاس ورڈ مٹا کر نیا بنائیں</button> — اس سے صرف پاس ورڈ مٹے گا، ڈیٹا نہیں۔</p>
+    </div>
+  </section>
+
+  <section id="dash" hidden>
+    <div class="dash-head">
+      <div>
+        <span class="sec-kicker">مالک کی لوحة</span>
+        <h1>پلیٹ فارم کا خلاصہ</h1>
+      </div>
+      <div class="dash-actions">
+        <button class="btn btn-outline" id="exportBtn" type="button">ڈیٹا ڈاؤن لوڈ کریں (JSON)</button>
+      </div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card"><b id="statLessons">8</b><span>حصے</span><small>قرآن، کہانیاں، اخلاق، تاریخ، سوال جواب</small></div>
+      <div class="stat-card"><b id="statQuiz">6</b><span>سوال جواب کے سوال</span><small>سب صفحے کے مواد سے</small></div>
+      <div class="stat-card"><b id="statPending">3</b><span>حصے علماء کے منتظر</span><small>مزید سورتیں، تفصیلی تاریخ، عبادات</small></div>
+      <div class="stat-card"><b id="statSug">0</b><span>تجاویز</span><small>والدین اور علماء سے</small></div>
+    </div>
+
+    <h2>تجاویز — والدین اور علماء سے</h2>
+    <div class="admin-section">
+      <h3>نئی تجاویز</h3>
+      <div id="sugList"><p class="muted">ابھی کوئی تجویز نہیں ہے۔ والدین اور علماء کی تجاویز یہاں آئیں گی۔</p></div>
+      <form id="sugForm" class="admin-form">
+        <h4>تجویز شامل کریں</h4>
+        <label>نام <input id="sugName" required placeholder="آپ کا نام"></label>
+        <label>قسم
+          <select id="sugType">
+            <option>نئی کہانی</option>
+            <option>نئی سورت</option>
+            <option>غلطی کی اصلاح</option>
+            <option>کوئی اور تجویز</option>
+          </select>
+        </label>
+        <label>تجویز <textarea id="sugText" rows="3" required placeholder="اپنی تجویز لکھیں"></textarea></label>
+        <button class="btn btn-primary" type="submit">تجویز محفوظ کریں</button>
+      </form>
+    </div>
+
+    <h2>مواد — کیا مکمل ہے، کیا باقی ہے؟</h2>
+    <div class="admin-section">
+      <h3>حصوں کی حالت</h3>
+      <div class="admin-row"><span><b>قرآن — الفاتحہ اور الاخلاص</b><br><small>عربی متن اور سادہ اردو مطلب — مکمل</small></span><span class="tag">مکمل</span></div>
+      <div class="admin-row"><span><b>انبیاء کی کہانیاں — 6 کہانیاں</b><br><small>مشہور حقائق، سادہ زبان — مکمل</small></span><span class="tag">مکمل</span></div>
+      <div class="admin-row"><span><b>اخلاق — 6 باتیں</b><br><small>سچ، مدد، احترام، مہربانی، معافی، نظم — مکمل</small></span><span class="tag">مکمل</span></div>
+      <div class="admin-row"><span><b>تاریخ — سلیمانی اسماعیلی</b><br><small>علیحدگی، داعی مطلق، نجران — مکمل</small></span><span class="tag">مکمل</span></div>
+      <div class="admin-row"><span><b>مزید سورتیں</b><br><small>علماء کی نگرانی میں شامل ہوں گی</small></span><span class="tag">منتظر</span></div>
+      <div class="admin-row"><span><b>تفصیلی تاریخ اور داعیوں کی فہرست</b><br><small>علماء کی نگرانی میں شامل ہوگی</small></span><span class="tag">منتظر</span></div>
+      <div class="admin-row"><span><b>عبادات اور مذہبی تعلیمات</b><br><small>علماء لکھیں گے اور منظوری دیں گے</small></span><span class="tag">منتظر</span></div>
+    </div>
+
+    <h2>کام کی فہرست</h2>
+    <div class="admin-section">
+      <ul class="checklist" id="checklist">
+        <li><label><input type="checkbox" data-k="c1"><span>علماء سے مزید سورتوں کا مطلب لیں</span></label></li>
+        <li><label><input type="checkbox" data-k="c2"><span>عبادات والا حصہ علماء سے لکھوائیں</span></label></li>
+        <li><label><input type="checkbox" data-k="c3"><span>بچوں کے لیے آواز والی کہانیاں ریکارڈ کروائیں (انسانی آواز)</span></label></li>
+        <li><label><input type="checkbox" data-k="c4"><span>والدین سے پہلی تجاویز لیں</span></label></li>
+        <li><label><input type="checkbox" data-k="c5"><span>پلیٹ فارم کو آن لائن شائع کریں</span></label></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<script>
+(function () {
+  'use strict';
+  var KEY = 'ismaili_urdu_admin_';
+  var gate = document.getElementById('gate');
+  var dash = document.getElementById('dash');
+  var setBox = document.getElementById('setPassBox');
+  var enterBox = document.getElementById('enterPassBox');
+  function load(k, d) { try { var v = localStorage.getItem(KEY + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  function save(k, v) { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch (e) {} }
+  function openDash() { gate.hidden = true; dash.hidden = false; renderSugs(); }
+  if (!localStorage.getItem(KEY + 'pass')) { setBox.hidden = false; } else { enterBox.hidden = false; }
+  document.getElementById('setPassForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var a = document.getElementById('newPass').value, b = document.getElementById('newPass2').value;
+    if (a !== b) { document.getElementById('setPassMsg').textContent = 'دونوں پاس ورڈ ایک جیسے نہیں ہیں۔'; return; }
+    localStorage.setItem(KEY + 'pass', a); openDash();
+  });
+  document.getElementById('enterPassForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (document.getElementById('passInput').value === localStorage.getItem(KEY + 'pass')) { openDash(); }
+    else { document.getElementById('passMsg').textContent = 'پاس ورڈ غلط ہے۔'; }
+  });
+  document.getElementById('resetPassBtn').addEventListener('click', function () {
+    if (confirm('پاس ورڈ مٹا دیا جائے گا۔ جاری رکھیں؟')) { localStorage.removeItem(KEY + 'pass'); location.reload(); }
+  });
+  function renderSugs() {
+    var list = load('sugs', []);
+    document.getElementById('statSug').textContent = list.length;
+    var box = document.getElementById('sugList');
+    if (!list.length) { box.innerHTML = '<p class="muted">ابھی کوئی تجویز نہیں ہے۔ والدین اور علماء کی تجاویز یہاں آئیں گی۔</p>'; return; }
+    box.innerHTML = list.map(function (s, i) {
+      return '<div class="admin-row"><span><b>' + s.name + ' — ' + s.type + '</b><br>' + s.text + '</span><span><button class="link-btn" data-i="' + i + '">مٹائیں</button></span></div>';
+    }).join('');
+    box.querySelectorAll('[data-i]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var l = load('sugs', []); l.splice(+btn.getAttribute('data-i'), 1); save('sugs', l); renderSugs();
+      });
+    });
+  }
+  document.getElementById('sugForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var l = load('sugs', []);
+    l.push({ name: document.getElementById('sugName').value, type: document.getElementById('sugType').value, text: document.getElementById('sugText').value });
+    save('sugs', l); e.target.reset(); renderSugs();
+  });
+  document.querySelectorAll('#checklist input').forEach(function (cb) {
+    cb.checked = !!load('chk_' + cb.getAttribute('data-k'), false);
+    cb.addEventListener('change', function () { save('chk_' + cb.getAttribute('data-k'), cb.checked); });
+  });
+  document.getElementById('exportBtn').addEventListener('click', function () {
+    var data = { suggestions: load('sugs', []), exported: new Date().toISOString() };
+    var a = document.createElement('a');
+    a.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(data, null, 2));
+    a.download = 'ismaili-urdu-admin.json'; a.click();
+  });
+})();
+</script>
+</body>
+</html>
