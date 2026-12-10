@@ -1,30 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>index.html</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-  <url><loc>ur/index.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>library.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ur/library.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>sahifa.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ur/sahifa.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>daaim.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ur/daaim.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>days.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ur/days.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ramadan.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ur/ramadan.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>umrah.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ur/umrah.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>sajjadiya.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>ur/sajjadiya.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>ali.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>ur/ali.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>wudu.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>ur/wudu.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>calendar.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>ur/calendar.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>teachers.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>ur/teachers.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>parents.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>ur/parents.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
-  <url><loc>admin.html</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
+<url><loc>index.html</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+<url><loc>ur/index.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+<url><loc>library.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/library.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>sahifa.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/sahifa.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>daaim.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/daaim.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>days.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/days.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ramadan.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/ramadan.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>umrah.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/umrah.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>madina.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/madina.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>quran.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/quran.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>sajjadiya.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ur/sajjadiya.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>sajjadiya-duas.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ur/sajjadiya-duas.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>majalis.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ur/majalis.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ali.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ur/ali.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ali-hadith.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ur/ali-hadith.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>akhlaq.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>ur/akhlaq.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+<url><loc>wudu.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>ur/wudu.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+<url><loc>calendar.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+<url><loc>ur/calendar.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+<url><loc>teachers.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+<url><loc>ur/teachers.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+<url><loc>parents.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+<url><loc>ur/parents.html</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+<url><loc>admin.html</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
 </urlset>
