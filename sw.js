@@ -2,38 +2,40 @@
 // Cache-first for the app shell, network fallback for everything else.
 var CACHE = 'ismaili-children-v2';
 var SHELL = [
-  'index.html',
-  'ur/index.html',
-  'library.html',
-  'ur/library.html',
-  'sahifa.html',
-  'ur/sahifa.html',
-  'daaim.html',
-  'ur/daaim.html',
-  'days.html',
-  'ur/days.html',
-  'ramadan.html',
-  'ur/ramadan.html',
-  'umrah.html',
-  'ur/umrah.html',
-  'sajjadiya.html',
-  'ur/sajjadiya.html',
-  'ali.html',
-  'ur/ali.html',
-  'styles.css',
-  'app.js',
-  'ur/app.js',
-  'admin.html',
-  'manifest.webmanifest',
-  'icon-192.png',
-  'icon-512.png',
-  'favicon.svg'
+'index.html',
+'ur/index.html',
+'library.html',
+'ur/library.html',
+'sahifa.html',
+'ur/sahifa.html',
+'daaim.html',
+'ur/daaim.html',
+'days.html',
+'ur/days.html',
+'ramadan.html',
+'ur/ramadan.html',
+'umrah.html',
+'ur/umrah.html',
+'sajjadiya.html',
+'ur/sajjadiya.html',
+'ali.html',
+'ur/ali.html',
+  'ali-hadith.html',
+  'ur/ali-hadith.html',
+'styles.css',
+'app.js',
+'ur/app.js',
+'admin.html',
+'manifest.webmanifest',
+'icon-192.png',
+'icon-512.png',
+'favicon.svg'
 ];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
     caches.open(CACHE).then(function (cache) { return cache.addAll(SHELL); })
-      .then(function () { return self.skipWaiting(); })
+    .then(function () { return self.skipWaiting(); })
   );
 });
 
