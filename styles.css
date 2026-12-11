@@ -25,6 +25,7 @@ a{color:var(--green)}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.96);border-bottom:1px solid var(--line)}
 .topbar-in{display:flex;align-items:center;gap:16px;min-height:58px}
 .brand{font-size:1.2rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+@media(max-width:600px){.brand{min-width:0;overflow:hidden;text-overflow:ellipsis}}
 .brand b{color:var(--green)}
 .brand-sub{display:block;font-size:.68rem;color:var(--muted)}
 .nav{display:flex;flex-wrap:wrap;gap:2px;margin-inline-start:auto}
@@ -44,7 +45,36 @@ a{color:var(--green)}
 @media(max-width:600px){
   .brand-sub{display:none}
   .brand{font-size:1.05rem}
+  .topbar-in{gap:8px}
+  .menu-btn{padding:8px 12px}
+  .lang-switch{padding:7px 11px;font-size:.9rem}
 }
+@media(max-width:480px){
+  .topbar-in{gap:6px}
+  .brand{font-size:.98rem}
+  .menu-btn{padding:6px 10px;font-size:.92rem}
+  .lang-switch{padding:6px 10px;font-size:.85rem}
+}
+@media(max-width:360px){
+  .brand{font-size:.9rem}
+  .menu-btn{padding:6px 8px}
+  .lang-switch{padding:5px 8px;font-size:.8rem}
+}
+@media(max-width:340px){
+  .topbar-in{gap:4px}
+  .brand{font-size:.82rem}
+  .menu-btn{padding:5px 7px;font-size:.85rem}
+  .lang-switch{padding:5px 7px;font-size:.78rem}
+}
+/* جداول عريضة (مثل جدول الصلوات) تُمرَّر أفقيًا بدل أن تخرج عن الشاشة */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-wrap table.pray{min-width:620px;width:100%;border-collapse:collapse;background:var(--card)}
+.table-wrap table.pray th,.table-wrap table.pray td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:start}
+.table-wrap table.pray th{background:var(--sand2);color:var(--green2)}
+@media(max-width:700px){.table-wrap table.pray{font-size:.92rem}}
+/* منع كسر التخطيط بكلمات أو أسماء ملفات طويلة على الشاشات الضيقة */
+.card,.cards-3>*,.tiles-grid>*,.stat-grid>*{min-width:0}
+p,li,h1,h2,h3{overflow-wrap:break-word}
 .hero{position:relative;color:#fff;padding:80px 0 64px;background:#1f5c46;border-bottom:4px solid var(--gold)}
 .hero-in{position:relative}
 .pill{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:5px 16px;font-size:.9rem}
