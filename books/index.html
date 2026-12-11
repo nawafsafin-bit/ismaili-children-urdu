@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الكتب كاملة — المنصة الدينية الإسماعيلية</title>
+<meta name="description" content="هذه الكتب الخمسة عشر التي أرسلها صاحب المنصة، منقولة إلى الموقع صفحاتٍ على الويب بنصها الكامل، لا ملفات PDF. الكتاب المكتوب عليه «النص الكامل» جاهز للقراءة صفحةً صفحة، والمكتوب عليه «مستبعد» لا يُنقل إلى المنصة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>
+body{font-family:'Noto Naskh Arabic',system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
+.book-meta{font-size:.95rem;color:var(--muted)}
+.book-meta b{color:var(--green2)}
+.book-nav{position:sticky;top:58px;z-index:40;background:var(--sand2);border:1px solid var(--line);border-radius:14px;padding:8px 14px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:18px 0}
+.book-nav a{font-weight:700;text-decoration:none}
+.book-nav input{width:90px;padding:6px 10px;border:1.5px solid var(--line);border-radius:999px;font-family:inherit}
+.book-nav button{padding:6px 16px;border:0;border-radius:999px;background:var(--green);color:#fff;font-family:inherit;font-weight:700;cursor:pointer}
+.toc-jump{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 16px}
+.toc-jump a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 12px;text-decoration:none;font-weight:700;font-size:.92rem}
+.toc-tens details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:8px 0}
+.toc-tens summary{cursor:pointer;font-weight:700;color:var(--green2)}
+.toc-pages{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0 4px}
+.toc-pages a{background:var(--sand2);border-radius:8px;padding:1px 10px;text-decoration:none;font-size:.92rem}
+.book-page{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:22px 26px;margin:18px 0;scroll-margin-top:130px}
+.book-page h2{color:var(--green2);border-bottom:2px solid var(--sand2);padding-bottom:6px}
+.book-page p{margin:0 0 12px;font-size:1.12rem;line-height:2.15}
+.page-links{display:flex;gap:16px;flex-wrap:wrap;font-size:.95rem;margin:4px 0 14px}
+.page-links a{font-weight:700;text-decoration:none}
+.unreadable{background:#fff8e6;border:2px dashed var(--gold);border-radius:14px;padding:16px 20px;font-weight:700}
+.book-page details{margin-top:12px}
+.book-page summary{cursor:pointer;font-weight:700;color:var(--green2)}
+.raw-extract{white-space:pre-wrap;word-break:break-word;background:var(--sand);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:.95rem;line-height:1.9;max-height:420px;overflow:auto}
+.status-done{background:#e8f3ee;color:var(--green)}
+.status-pending{background:#fff3d6;color:#8a6d1a}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="../index.html"><b>المنصة الدينية</b> الإسماعيلية<span class="brand-sub">منصة شاملة للإسماعيليين — قرآن، صحيفة، أحكام، تاريخ، وتعليم</span></a>
+    <nav class="nav" id="nav">
+      <a href="../index.html">الرئيسية</a>
+      <a href="../library.html">المكتبة والكتب</a>
+      <a href="../index.html#duas">الأدعية</a>
+      <a href="../madina.html">الزيارات</a>
+      <a href="../quran.html">القرآن</a>
+      <a href="../sahifa.html">صحيفة الصلاة</a>
+      <a href="../daaim.html">دعائم الإسلام</a>
+      <a href="../days.html">الأيام الفاضلة</a>
+      <a href="../calendar.html">التقويم الفاطمي</a>
+      <a href="../teachers.html">المعلمون والمعلمات</a>
+      <a href="../parents.html">متابعة الأطفال</a>
+    </nav>
+    <a class="lang-switch" href="../ur/books/index.html">اردو</a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة">القائمة</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-in">
+    <span class="pill">المكتبة — 15 كتابًا — 4,367 صفحة</span>
+    <h1>الكتب كاملة</h1>
+    <p class="hero-sub">هذه الكتب الخمسة عشر التي أرسلها صاحب المنصة، منقولة إلى الموقع صفحاتٍ على الويب بنصها الكامل، لا ملفات PDF. الكتاب المكتوب عليه «النص الكامل» جاهز للقراءة صفحةً صفحة، والمكتوب عليه «مستبعد» لا يُنقل إلى المنصة.</p>
+  </div>
+</section>
+<section class="section" id="books">
+  <div class="container">
+    <div class="cards-3">
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>دعائم الإسلام — الجزء الأول</h3><p class="book-meta"><b>المؤلف:</b> القاضي النعمان بن محمد (ت 363هـ) — <b>الصفحات:</b> 429</p><p><a href="daaim-1.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>دعائم الإسلام — الجزء الثاني</h3><p class="book-meta"><b>المؤلف:</b> القاضي النعمان بن محمد (ت 363هـ) — <b>الصفحات:</b> 544</p><p><a href="daaim-2.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>الصحيفة السجادية الكاملة</h3><p class="book-meta"><b>المؤلف:</b> أدعية الإمام زين العابدين عليه السلام — <b>الصفحات:</b> 337</p><p><a href="sajjadiya-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>صحيفة الصلاة — الصحيفة الإلكترونية</h3><p class="book-meta"><b>المؤلف:</b> ترتيب المنصوب الحاج سيد نصر الله بن هبة الله — <b>الصفحات:</b> 320</p><p><a href="sahifa-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>خصائص أمير المؤمنين</h3><p class="book-meta"><b>المؤلف:</b> الإمام النسائي (ت 303هـ) — <b>الصفحات:</b> 254</p><p><a href="khasais-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>أيام وليالي السنة مع المأثورة</h3><p class="book-meta"><b>المؤلف:</b> غير مذكور في النسخة — <b>الصفحات:</b> 214</p><p><a href="days-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>الصحيفة المختصرة</h3><p class="book-meta"><b>المؤلف:</b> غير مذكور في النسخة — <b>الصفحات:</b> 308</p><p><a href="mukhtasara.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>منسك العمرة من البداية حتى النهاية</h3><p class="book-meta"><b>المؤلف:</b> غير مذكور في النسخة — <b>الصفحات:</b> 71</p><p><a href="umrah-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>الصلوات المأثورة في الليالي الفضيلة</h3><p class="book-meta"><b>المؤلف:</b> غير مذكور في النسخة — <b>الصفحات:</b> 47</p><p><a href="ramadan-nights-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>المجالس المؤيدية — المائة الأولى</h3><p class="book-meta"><b>المؤلف:</b> المؤيد في الدين هبة الله الشيرازي (ت 470هـ) — <b>الصفحات:</b> 529</p><p><a href="majalis-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card placeholder"><span class="tag status-pending">مستبعد</span><h3>الإمامة وقواعد العقيدة</h3><p class="book-meta"><b>المؤلف:</b> الدكتور مصطفى غالب — <b>الصفحات:</b> 336</p><p>هذا الكتاب مستبعد من المنصة ولا يُنقل إليها.</p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>منسك زيارة مدينة الرسول ﷺ</h3><p class="book-meta"><b>المؤلف:</b> غير معروف — <b>الصفحات:</b> 80</p><p><a href="madina-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>صحيفة الوضوء والصلاة للأولاد</h3><p class="book-meta"><b>المؤلف:</b> منشورات الدعوة السليمانية الهاشمية، 1434هـ — <b>الصفحات:</b> 119</p><p><a href="wudu-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>مصباح الشريعة</h3><p class="book-meta"><b>المؤلف:</b> منسوب إلى الإمام جعفر الصادق عليه السلام — <b>الصفحات:</b> 210</p><p><a href="misbah-full.html">اقرأ النص الكامل</a></p></div>
+<div class="card"><span class="tag status-done">النص الكامل</span><h3>المصحف كاملًا</h3><p class="book-meta"><b>النص:</b> القرآن الكريم كاملًا بالرسم العثماني، 114 سورة</p><p><a href="quran-full.html">اقرأ المصحف كاملًا</a></p></div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <p><b>المنصة الدينية الإسماعيلية</b> — منصة شاملة للإسماعيليين، بالعربية البسيطة.</p>
+    <p>نرجو من الوالدين أن يراجعوا المحتوى بأنفسهم قبل تعليمه لأطفالهم.</p>
+    <p><a href="../index.html">الرئيسية</a> • <a href="../library.html">المكتبة والكتب</a> • <a href="index.html">الكتب كاملة</a> • <a href="../sahifa.html">صحيفة الصلاة</a> • <a href="../daaim.html">دعائم الإسلام</a></p>
+    <p class="muted">© 2026 — المحتوى يكتمل تدريجيًا، بإشراف العلماء.</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){document.getElementById('nav').classList.toggle('open');});
+var jf=document.getElementById('jumpForm');
+if(jf){jf.addEventListener('submit',function(e){e.preventDefault();var n=parseInt(document.getElementById('jumpInput').value,10);var el=document.getElementById('p'+n);if(el){el.scrollIntoView();history.replaceState(null,'','#p'+n);}});}
+</script>
+</body>
+</html>
