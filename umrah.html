@@ -20,14 +20,21 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
 <header class="topbar">
   <div class="container topbar-in">
     <a class="brand" href="index.html"><b>المنصة الدينية</b> الإسماعيلية<span class="brand-sub">منصة شاملة للإسماعيليين — قرآن، صحيفة، أحكام، تاريخ، وتعليم</span></a>
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
       <a href="index.html">الرئيسية</a>
-      <a href="library.html">المكتبة</a>
-      <a href="umrah.html">منسك العمرة</a>
-      <a href="ramadan.html">ليالي رمضان</a>
-      <a href="days.html">أيام وليالي السنة</a>
+      <a href="library.html">المكتبة والكتب</a>
+      <a href="index.html#duas">الأدعية</a>
+      <a href="madina.html">الزيارات</a>
+      <a href="quran.html">القرآن</a>
+      <a href="sahifa.html">صحيفة الصلاة</a>
+      <a href="daaim.html">دعائم الإسلام</a>
+      <a href="days.html">الأيام الفاضلة</a>
+      <a href="calendar.html">التقويم الفاطمي</a>
+      <a href="teachers.html">المعلمون والمعلمات</a>
+      <a href="parents.html">متابعة الأطفال</a>
     </nav>
     <a class="lang-switch" href="ur/umrah.html">اردو</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-controls="nav" aria-expanded="false">القائمة</button>
   </div>
 </header>
 
@@ -143,5 +150,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <p class="muted">© 2026 — المحتوى يكتمل تدريجيًا، بإشراف العلماء.</p>
   </div>
 </footer>
+<script src="app.js"></script>
 </body>
 </html>

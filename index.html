@@ -27,22 +27,21 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
 <header class="topbar">
   <div class="container topbar-in">
     <a class="brand" href="#top"><b>المنصة الدينية</b> الإسماعيلية<span class="brand-sub">منصة شاملة للإسماعيليين — قرآن، صحيفة، أحكام، تاريخ، وتعليم</span></a>
-    <nav class="nav" id="nav">
-      <a href="#quran">القرآن</a>
-      <a href="#stories">قصص الأنبياء</a>
-      <a href="#akhlaq">الأخلاق</a>
-      <a href="#days">الأيام الفاضلة</a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="index.html" class="active" aria-current="page">الرئيسية</a>
+      <a href="library.html">المكتبة والكتب</a>
       <a href="#duas">الأدعية</a>
-      <a href="library.html">المكتبة</a> <a href="quran.html">السور القصار</a> <a href="madina.html">زيارة المدينة</a> <a href="majalis.html">المجالس المؤيدية</a>
+      <a href="madina.html">الزيارات</a>
+      <a href="quran.html">القرآن</a>
+      <a href="sahifa.html">صحيفة الصلاة</a>
+      <a href="daaim.html">دعائم الإسلام</a>
+      <a href="days.html">الأيام الفاضلة</a>
       <a href="calendar.html">التقويم الفاطمي</a>
       <a href="teachers.html">المعلمون والمعلمات</a>
       <a href="parents.html">متابعة الأطفال</a>
-      <a href="#history">تاريخنا</a>
-      <a href="#quiz">أسئلة وأجوبة</a>
-      <a href="#parents">للوالدين</a>
     </nav>
     <a class="lang-switch" href="ur/index.html">اردو</a>
-    <button class="menu-btn" id="menuBtn" aria-label="القائمة">القائمة</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-controls="nav" aria-expanded="false">القائمة</button>
   </div>
 </header>
 
@@ -60,6 +59,51 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
   </div>
 </section>
 
+<!-- SECTIONS TILES -->
+<section class="section tiles-section" id="sections">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-kicker">أقسام المنصة</span>
+      <h2>ماذا تريد أن تقرأ اليوم؟</h2>
+      <p>كل أقسام المنصة أمامك هنا، للكبار والصغار. اضغط أي قسم لتدخل إليه مباشرة.</p>
+    </div>
+    <h3 class="tiles-group">القرآن والأدعية والعبادة</h3>
+    <div class="tiles-grid">
+      <a class="tile" href="quran.html"><h4>القرآن</h4><p>السور القصار بنصها ومعناها البسيط، للقراءة والحفظ.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="#duas"><h4>الأدعية</h4><p>أدعية من القرآن للحياة اليومية، وللوالدين، وقبل الأكل والنوم.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="sahifa.html"><h4>صحيفة الصلاة</h4><p>الطهارة والصلاة والتطوعات والأيام الفاضلة والأدعية مرتبة بأجزائها.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="sajjadiya-duas.html"><h4>الصحيفة السجادية</h4><p>أدعية الإمام زين العابدين عليه السلام ومناجاته.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="wudu.html"><h4>الوضوء والصلاة للأولاد</h4><p>خطوات الوضوء ودعاء كل عضو، والصلوات الخمس وجدولها.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="#days"><h4>الأيام الفاضلة</h4><p>الجمعة ورمضان وليلة القدر والعيدان وعرفة وعاشوراء.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="days.html"><h4>أيام وليالي السنة</h4><p>مناسبات السنة كلها بالترتيب، شهرًا بشهر.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="ramadan.html"><h4>ليالي رمضان</h4><p>صلوات ليالي رمضان وليلة القدر ودعاء الوداع.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="calendar.html"><h4>التقويم الفاطمي</h4><p>تاريخ اليوم بالتقويم الفاطمي، وشهور السنة، والمناسبات القادمة.</p><span class="tile-more">ادخل القسم ←</span></a>
+    </div>
+    <h3 class="tiles-group">الزيارات</h3>
+    <div class="tiles-grid">
+      <a class="tile" href="madina.html"><h4>الزيارات</h4><p>منسك العمرة وزيارة المدينة المنورة في مكان واحد.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="umrah.html"><h4>منسك العمرة</h4><p>خطوات العمرة العشر من البداية حتى الوداع، والتلبية.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="madina.html"><h4>زيارة المدينة</h4><p>خطوات زيارة المدينة المنورة وأدعيتها.</p><span class="tile-more">ادخل القسم ←</span></a>
+    </div>
+    <h3 class="tiles-group">المكتبة والكتب</h3>
+    <div class="tiles-grid">
+      <a class="tile" href="books/index.html"><h4>المكتبة والكتب</h4><p>كتب المنصة الخمسة عشر بنصها الكامل، تقرأها صفحة صفحة.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="daaim.html"><h4>دعائم الإسلام</h4><p>فهرس جزأي دعائم الإسلام للقاضي النعمان بكُتبه كلها.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="ali-hadith.html"><h4>خصائص أمير المؤمنين</h4><p>قصص ومواضيع من خصائص أمير المؤمنين علي عليه السلام.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="akhlaq.html"><h4>مصباح الشريعة</h4><p>أبواب الأخلاق والسلوك، بابًا بعد باب.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="majalis.html"><h4>المجالس المؤيدية</h4><p>فهرس المجالس المؤيدية وملخصات منها.</p><span class="tile-more">ادخل القسم ←</span></a>
+    </div>
+    <h3 class="tiles-group">التعليم والأسرة</h3>
+    <div class="tiles-grid">
+      <a class="tile" href="teachers.html"><h4>المعلمون والمعلمات</h4><p>دروس مباشرة: معلمون للأولاد ومعلمات للبنات، فرديًا وجماعيًا.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="parents.html"><h4>متابعة الأطفال</h4><p>دليل الوالدين لمتابعة تقدم أطفالهم في الحفظ والتعلم.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="#stories"><h4>قصص الأنبياء</h4><p>قصص آدم ونوح وإبراهيم وموسى وعيسى ومحمد عليهم السلام، بكلمات بسيطة.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="#akhlaq"><h4>الأخلاق</h4><p>الصدق ومساعدة الآخرين واحترام الوالدين — أخلاقنا كل يوم.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="#history"><h4>تاريخنا</h4><p>الإمام علي وكربلاء ونجران وأهل البيت عليهم السلام.</p><span class="tile-more">ادخل القسم ←</span></a>
+      <a class="tile" href="#quiz"><h4>أسئلة وأجوبة</h4><p>أسئلة قصيرة يلعبها الأطفال مع والديهم ويتعلمون منها.</p><span class="tile-more">ادخل القسم ←</span></a>
+    </div>
+  </div>
+</section>
 <!-- SEARCH -->
 <section class="section" id="search">
   <div class="container">
@@ -166,7 +210,7 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
       <div class="card"><h3>النظافة والترتيب</h3><p>حافظ على نظافة أشيائك، واعمل في وقته، ورتّب غرفتك وكتبك.</p></div>
     </div>
   </div>
-<p><a href="akhlaq.html">المزيد من الأخلاق: مصباح الشريعة — 84 بابًا ملخصًا</a></p></section>
+</section>
 
 <!-- BLESSED DAYS -->
 <section class="section" id="days">
@@ -283,7 +327,7 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
       <div class="card"><h3><a href="ramadan.html">ليالي رمضان وليلة القدر</a></h3><p>الغسل في ليالي 17 و19 و21، التهجد، وليلة القدر ودعاء الوداع — من الصلوات المأثورة.</p></div>
       <div class="card"><h3><a href="umrah.html">منسك العمرة</a></h3><p>خطوات العمرة العشر من البداية حتى الوداع، والتلبية — من منسك العمرة.</p></div>
       <div class="card"><h3><a href="sajjadiya.html">الصحيفة السجادية</a></h3><p>أدعية الإمام زين العابدين: تعريف بالكتاب، وما تحقق منه، وقائمة الأدعية التي يكملها العلماء.</p></div>
-      <div class="card"><h3><a href="ali.html">فضائل أمير المؤمنين علي</a></h3><p>مواضيع قصص للأطفال عن علي وفاطمة والحسن والحسين — من خصائص أمير المؤمنين للنسائي. — والقصص المبسطة في <a href="ali-hadith.html">صفحة القصص</a>.</p></div>
+      <div class="card"><h3><a href="ali.html">فضائل أمير المؤمنين علي</a></h3><p>مواضيع قصص للأطفال عن علي وفاطمة والحسن والحسين — من خصائص أمير المؤمنين للنسائي.</p></div>
       <div class="card"><h3><a href="wudu.html">الوضوء والصلاة للأولاد</a></h3><p>خطوات الوضوء ودعاء كل عضو، وأركانه وسننه، والتيمم، والصلوات الخمس وجدولها وتعقيب الفجر — من صحيفة الوضوء والصلاة للأولاد.</p></div>
     </div>
   </div>
@@ -316,7 +360,7 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
   <div class="container">
     <p><b>المنصة الدينية الإسماعيلية</b> — منصة شاملة للإسماعيليين، بالعربية البسيطة.</p>
     <p>نرجو من الوالدين أن يراجعوا المحتوى بأنفسهم قبل تعليمه لأطفالهم.</p>
-    <p><a href="admin.html">لوحة المالك</a> • <a href="library.html">المكتبة</a> • <a href="ali-hadith.html">قصص علي</a> • <a href="calendar.html">التقويم الفاطمي</a> • <a href="teachers.html">المعلمون والمعلمات</a> • <a href="parents.html">متابعة الأطفال</a> • <a href="quran.html">السور القصار</a> • <a href="madina.html">زيارة المدينة</a> • <a href="ur/index.html">اردو</a></p>
+    <p><a href="admin.html">لوحة المالك</a> • <a href="library.html">المكتبة</a> • <a href="calendar.html">التقويم الفاطمي</a> • <a href="teachers.html">المعلمون والمعلمات</a> • <a href="parents.html">متابعة الأطفال</a> • <a href="ur/index.html">اردو</a></p>
     <p class="muted">© 2026 — المحتوى يكتمل تدريجيًا، بإشراف العلماء.</p>
   </div>
 </footer>

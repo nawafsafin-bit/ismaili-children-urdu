@@ -30,14 +30,21 @@ details summary{cursor:pointer;font-weight:700;color:var(--green2)}
 <header class="topbar">
   <div class="container topbar-in">
     <a class="brand" href="index.html"><b>المنصة الدينية</b> الإسماعيلية<span class="brand-sub">منصة شاملة للإسماعيليين — قرآن، صحيفة، أحكام، تاريخ، وتعليم</span></a>
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
       <a href="index.html">الرئيسية</a>
-      <a href="library.html">المكتبة</a>
+      <a href="library.html">المكتبة والكتب</a>
+      <a href="index.html#duas">الأدعية</a>
+      <a href="madina.html">الزيارات</a>
+      <a href="quran.html">القرآن</a>
       <a href="sahifa.html">صحيفة الصلاة</a>
       <a href="daaim.html">دعائم الإسلام</a>
+      <a href="days.html">الأيام الفاضلة</a>
+      <a href="calendar.html">التقويم الفاطمي</a>
+      <a href="teachers.html">المعلمون والمعلمات</a>
+      <a href="parents.html">متابعة الأطفال</a>
     </nav>
     <a class="lang-switch" href="ur/wudu.html">اردو</a>
-    <button class="menu-btn" id="menuBtn" aria-label="القائمة">القائمة</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-controls="nav" aria-expanded="false">القائمة</button>
   </div>
 </header>
 
@@ -366,10 +373,10 @@ details summary{cursor:pointer;font-weight:700;color:var(--green2)}
 </footer>
 
 <script>
-var b=document.getElementById('menuBtn');if(b){b.addEventListener('click',function(){var n=document.getElementById('nav');n.style.display=(n.style.display==='flex')?'none':'flex';});}
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
   navigator.serviceWorker.register('sw.js').catch(function () {});
 }
 </script>
+<script src="app.js"></script>
 </body>
 </html>
