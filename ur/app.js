@@ -2,11 +2,33 @@
 (function () {
   'use strict';
 
-  // --- Menu ---
+  // --- Menu (shared by every page: same nav, same behaviour) ---
   var menuBtn = document.getElementById('menuBtn');
   var nav = document.getElementById('nav');
-  if (menuBtn && nav) {
-    menuBtn.addEventListener('click', function () { nav.classList.toggle('open'); });
+  if (menuBtn && nav && !nav.dataset.menuReady) {
+    nav.dataset.menuReady = '1';
+    var setMenu = function (open) {
+      nav.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    var isOpen = function () { return nav.classList.contains('open'); };
+    setMenu(false);
+    menuBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setMenu(!isOpen());
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setMenu(false);
+    });
+    document.addEventListener('click', function (e) {
+      if (isOpen() && !nav.contains(e.target) && e.target !== menuBtn) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && isOpen()) { setMenu(false); menuBtn.focus(); }
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 1150) setMenu(false);
+    });
   }
 
   // --- Search index (page content) ---

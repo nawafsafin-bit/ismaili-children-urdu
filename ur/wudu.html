@@ -29,14 +29,21 @@ details summary{cursor:pointer;font-weight:700;color:var(--green2)}
 <header class="topbar">
   <div class="container topbar-in">
     <a class="brand" href="../index.html"><b>اسماعیلی دینی</b> پلیٹ فارم<span class="brand-sub">اسماعیلیوں کے لیے جامع پلیٹ فارم — سادہ اردو میں</span></a>
-    <nav class="nav" id="nav">
-      <a href="../index.html">مرکزی صفحہ</a>
-      <a href="library.html">لائبریری</a>
+    <nav class="nav" id="nav" aria-label="مرکزی فہرست">
+      <a href="index.html">مرکزی صفحہ</a>
+      <a href="library.html">کتب خانہ اور کتابیں</a>
+      <a href="index.html#duas">دعائیں</a>
+      <a href="madina.html">زیارات</a>
+      <a href="quran.html">قرآن</a>
       <a href="sahifa.html">صحیفۃ الصلاۃ</a>
       <a href="daaim.html">دعائم الاسلام</a>
+      <a href="days.html">مقدس دن</a>
+      <a href="calendar.html">فاطمی کیلنڈر</a>
+      <a href="teachers.html">استاد اور استانیاں</a>
+      <a href="parents.html">بچوں کی نگرانی</a>
     </nav>
     <a class="lang-switch" href="../wudu.html">العربية</a>
-    <button class="menu-btn" id="menuBtn" aria-label="فہرست">فہرست</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="فہرست" aria-controls="nav" aria-expanded="false">فہرست</button>
   </div>
 </header>
 
@@ -365,10 +372,10 @@ details summary{cursor:pointer;font-weight:700;color:var(--green2)}
 </footer>
 
 <script>
-var b=document.getElementById('menuBtn');if(b){b.addEventListener('click',function(){var n=document.getElementById('nav');n.style.display=(n.style.display==='flex')?'none':'flex';});}
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
   navigator.serviceWorker.register('../sw.js').catch(function () {});
 }
 </script>
+<script src="app.js"></script>
 </body>
 </html>

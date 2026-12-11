@@ -26,15 +26,21 @@
 <header class="topbar">
   <div class="container topbar-in">
     <a class="brand" href="index.html"><b>اسماعیلی دینی</b> پلیٹ فارم<span class="brand-sub">اسماعیلیوں کے لیے جامع پلیٹ فارم — قرآن، صحیفہ، احکام، تاریخ اور تعلیم</span></a>
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="مرکزی فہرست">
       <a href="index.html">مرکزی صفحہ</a>
-      <a href="library.html">لائبریری</a>
+      <a href="library.html">کتب خانہ اور کتابیں</a>
+      <a href="index.html#duas">دعائیں</a>
+      <a href="madina.html">زیارات</a>
+      <a href="quran.html">قرآن</a>
+      <a href="sahifa.html">صحیفۃ الصلاۃ</a>
+      <a href="daaim.html">دعائم الاسلام</a>
+      <a href="days.html">مقدس دن</a>
       <a href="calendar.html">فاطمی کیلنڈر</a>
-      <a href="teachers.html">استاد اور استانیاں</a>
+      <a href="teachers.html" class="active" aria-current="page">استاد اور استانیاں</a>
       <a href="parents.html">بچوں کی نگرانی</a>
     </nav>
     <a class="lang-switch" href="../teachers.html">العربية</a>
-    <button class="menu-btn" id="menuBtn" aria-label="فہرست">فہرست</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="فہرست" aria-controls="nav" aria-expanded="false">فہرست</button>
   </div>
 </header>
 
@@ -207,11 +213,6 @@
   </div>
 </footer>
 <script src="teachers.js"></script>
-<script>
-var menuBtn = document.getElementById('menuBtn');
-if (menuBtn) menuBtn.addEventListener('click', function () {
-  document.getElementById('nav').classList.toggle('open');
-});
-</script>
+<script src="app.js"></script>
 </body>
 </html>

@@ -15,14 +15,21 @@
 <header class="topbar">
   <div class="container topbar-in">
     <a class="brand" href="../index.html"><b>اسماعیلی دینی</b> پلیٹ فارم<span class="brand-sub">اسماعیلیوں کے لیے جامع پلیٹ فارم — قرآن، صحیفہ، احکام، تاریخ اور تعلیم</span></a>
-    <nav class="nav" id="nav">
-      <a href="../index.html">مرکزی صفحہ</a>
-      <a href="../library.html">کتب خانہ</a>
-      <a href="umrah.html">مناسک عمرہ</a>
-      <a href="ramadan.html">رمضان کی راتیں</a>
-      <a href="days.html">سال کے دن اور راتیں</a>
+    <nav class="nav" id="nav" aria-label="مرکزی فہرست">
+      <a href="index.html">مرکزی صفحہ</a>
+      <a href="library.html">کتب خانہ اور کتابیں</a>
+      <a href="index.html#duas">دعائیں</a>
+      <a href="madina.html">زیارات</a>
+      <a href="quran.html">قرآن</a>
+      <a href="sahifa.html">صحیفۃ الصلاۃ</a>
+      <a href="daaim.html">دعائم الاسلام</a>
+      <a href="days.html" class="active" aria-current="page">مقدس دن</a>
+      <a href="calendar.html">فاطمی کیلنڈر</a>
+      <a href="teachers.html">استاد اور استانیاں</a>
+      <a href="parents.html">بچوں کی نگرانی</a>
     </nav>
     <a class="lang-switch" href="../days.html">العربية</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="فہرست" aria-controls="nav" aria-expanded="false">فہرست</button>
   </div>
 </header>
 
@@ -164,5 +171,6 @@
     <p class="muted">© 2026 — مواد آہستہ آہستہ مکمل ہو رہی ہے، علماء کی نگرانی میں۔</p>
   </div>
 </footer>
+<script src="app.js"></script>
 </body>
 </html>
