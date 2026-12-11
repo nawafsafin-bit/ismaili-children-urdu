@@ -1,40 +1,22 @@
-// Service worker — Ismaili children's platform (Arabic default, Urdu in ur/)
-// Cache-first for the app shell, network fallback for everything else.
-var CACHE = 'ismaili-children-v4';
+// Service worker — network-first so the site always opens fresh;
+// cache is only an offline fallback and can never block or blank a page.
+var CACHE = 'ismaili-v5';
 var SHELL = [
+  './',
   'index.html',
   'ur/index.html',
-  'library.html',
-  'ur/library.html',
-  'sahifa.html',
-  'ur/sahifa.html',
-  'daaim.html',
-  'ur/daaim.html',
-  'days.html',
-  'ur/days.html',
-  'ramadan.html',
-  'ur/ramadan.html',
-  'umrah.html',
-  'ur/umrah.html',
-  'sajjadiya.html',
-  'ur/sajjadiya.html',
-  'ali.html',
-  'ur/ali.html',
-  'wudu.html',
-  'ur/wudu.html',
   'styles.css',
   'app.js',
   'ur/app.js',
-  'admin.html',
   'manifest.webmanifest',
-  'icon-192.png',
-  'icon-512.png',
   'favicon.svg'
 ];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
-    caches.open(CACHE).then(function (cache) { return cache.addAll(SHELL); })
+    caches.open(CACHE)
+      .then(function (cache) { return cache.addAll(SHELL); })
+      .catch(function () { /* shell precache is best-effort only */ })
       .then(function () { return self.skipWaiting(); })
   );
 });
@@ -49,18 +31,26 @@ self.addEventListener('activate', function (event) {
 });
 
 self.addEventListener('fetch', function (event) {
-  if (event.request.method !== 'GET') { return; }
+  var req = event.request;
+  if (req.method !== 'GET') { return; }
+  var url = new URL(req.url);
+  if (url.origin !== self.location.origin) { return; } // never intercept external
   event.respondWith(
-    caches.match(event.request, { ignoreSearch: true }).then(function (cached) {
-      if (cached) { return cached; }
-      return fetch(event.request).then(function (response) {
-        return response;
-      }).catch(function () {
-        // Offline and not cached: fall back to the home page for navigation.
-        if (event.request.mode === 'navigate') {
+    fetch(req).then(function (response) {
+      // Cache successful same-origin responses for offline reading.
+      if (response && response.ok) {
+        var copy = response.clone();
+        caches.open(CACHE).then(function (cache) { cache.put(req, copy); });
+      }
+      return response;
+    }).catch(function () {
+      // Offline: serve the cached copy if we have one.
+      return caches.match(req, { ignoreSearch: true }).then(function (cached) {
+        if (cached) { return cached; }
+        if (req.mode === 'navigate') {
           return caches.match('index.html');
         }
-        throw new Error('offline');
+        return new Response('', { status: 504, statusText: 'offline' });
       });
     })
   );

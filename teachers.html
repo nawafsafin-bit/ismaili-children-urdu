@@ -5,16 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>المعلمون والمعلمات — المنصة الدينية الإسماعيلية</title>
 <meta name="description" content="المعلمون والمعلمات: معلمون للأولاد ومعلمات للبنات، لتعليم اللغة العربية وحفظ الصحيفة وطريقة الصلاة وأيام الصيام. احجز درسًا لطفلك.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f5c46">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
-body{font-family:'Noto Naskh Arabic',system-ui,sans-serif;line-height:1.9}
-h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
+body{font-family:system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:sans-serif;line-height:1.6}
 .form-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow);margin-top:18px}
 .form-card form{display:grid;gap:14px}
 .form-card label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.95rem}
@@ -45,7 +42,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-controls="nav" aria-expanded="false">القائمة</button>
   </div>
 </header>
-
 <section class="hero" id="top">
   <div class="container hero-in">
     <span class="pill">تعليم حي — معلمون ومعلمات من الجماعة</span>
@@ -54,7 +50,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <p class="hero-line">الدروس مدفوعة باتفاق كتابي لاحقًا — لا أسعار هنا، ولا دفع في الموقع.</p>
   </div>
 </section>
-
 <section class="section" id="subjects">
   <div class="container">
     <div class="sec-head">
@@ -70,7 +65,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <section class="section alt" id="male">
   <div class="container">
     <div class="sec-head">
@@ -85,7 +79,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <section class="section" id="female">
   <div class="container">
     <div class="sec-head">
@@ -100,7 +93,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <section class="section alt" id="booking">
   <div class="container">
     <div class="sec-head">
@@ -164,7 +156,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <div id="myBookings"></div>
   </div>
 </section>
-
 <section class="section" id="apply">
   <div class="container">
     <div class="sec-head">
@@ -205,7 +196,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <footer class="footer">
   <div class="container">
     <p><b>المنصة الدينية الإسماعيلية</b> — منصة شاملة للإسماعيليين، بالعربية البسيطة.</p>
@@ -215,6 +205,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
   </div>
 </footer>
 <script src="teachers.js"></script>
-<script src="app.js"></script>
+<script defer src="app.js"></script>
 </body>
 </html>

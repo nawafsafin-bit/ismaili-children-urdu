@@ -5,16 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>التقويم الفاطمي للأطفال — المنصة الدينية الإسماعيلية</title>
 <meta name="description" content="التقويم الفاطمي للأطفال: تاريخ اليوم، وشهور السنة، والمناسبات القادمة — رمضان والعيدان وعرفة وعاشوراء والمولد.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f5c46">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
-body{font-family:'Noto Naskh Arabic',system-ui,sans-serif;line-height:1.9}
-h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
+body{font-family:system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:sans-serif;line-height:1.6}
 .cal-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
 .cal-table th{background:var(--green);color:#fff;padding:10px 4px;font-size:.9rem}
 .cal-table td{border:1px solid var(--line);padding:10px 4px;text-align:center;vertical-align:top}
@@ -47,7 +44,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-controls="nav" aria-expanded="false">القائمة</button>
   </div>
 </header>
-
 <section class="hero" id="top">
   <div class="container hero-in">
     <span class="pill">للأطفال — تعلّم التاريخ الهجري</span>
@@ -56,7 +52,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <p class="hero-line" id="todayDate">…</p>
   </div>
 </section>
-
 <section class="section" id="month">
   <div class="container">
     <div class="sec-head">
@@ -70,7 +65,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <section class="section alt" id="occasions-sec">
   <div class="container">
     <div class="sec-head">
@@ -86,7 +80,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <footer class="footer">
   <div class="container">
     <p><b>المنصة الدينية الإسماعيلية</b> — منصة شاملة للإسماعيليين، بالعربية البسيطة.</p>
@@ -96,6 +89,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
   </div>
 </footer>
 <script src="calendar.js"></script>
-<script src="app.js"></script>
+<script defer src="app.js"></script>
 </body>
 </html>

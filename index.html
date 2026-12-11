@@ -6,9 +6,6 @@
 <title>المنصة الدينية الإسماعيلية — منصة شاملة للإسماعيليين</title>
 <meta name="description" content="المنصة الدينية الإسماعيلية: منصة شاملة للإسماعيليين — قرآن، صحيفة، أحكام، تاريخ، وتعليم، بالعربية والأوردو، للكبار والصغار.">
 <link rel="canonical" href="index.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f5c46">
@@ -19,8 +16,8 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
-body{font-family:'Noto Naskh Arabic',system-ui,sans-serif;line-height:1.9}
-h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
+body{font-family:system-ui,sans-serif;line-height:1.9}
+h1,h2,h3{font-family:sans-serif;line-height:1.6}
 </style>
 </head>
 <body>
@@ -44,7 +41,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-controls="nav" aria-expanded="false">القائمة</button>
   </div>
 </header>
-
 <!-- HERO -->
 <section class="hero" id="top">
   <div class="container hero-in">
@@ -58,7 +54,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- SECTIONS TILES -->
 <section class="section tiles-section" id="sections">
   <div class="container">
@@ -119,7 +114,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <div class="results" id="searchResults"></div>
   </div>
 </section>
-
 <!-- QURAN -->
 <section class="section alt" id="quran">
   <div class="container">
@@ -149,7 +143,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- PROPHETS STORIES -->
 <section class="section" id="stories">
   <div class="container">
@@ -192,7 +185,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- AKHLAQ -->
 <section class="section alt" id="akhlaq">
   <div class="container">
@@ -211,7 +203,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- BLESSED DAYS -->
 <section class="section" id="days">
   <div class="container">
@@ -236,7 +227,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- DUAS -->
 <section class="section alt" id="duas">
   <div class="container">
@@ -273,7 +263,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- HISTORY -->
 <section class="section" id="history">
   <div class="container">
@@ -292,7 +281,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- QUIZ -->
 <section class="section alt" id="quiz">
   <div class="container">
@@ -310,7 +298,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- LIBRARY (new from the 15 books) -->
 <section class="section alt" id="library">
   <div class="container">
@@ -332,7 +319,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <!-- PARENTS -->
 <section class="section" id="parents">
   <div class="container">
@@ -355,7 +341,6 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     </div>
   </div>
 </section>
-
 <footer class="footer">
   <div class="container">
     <p><b>المنصة الدينية الإسماعيلية</b> — منصة شاملة للإسماعيليين، بالعربية البسيطة.</p>
@@ -364,7 +349,7 @@ h1,h2,h3{font-family:'Noto Naskh Arabic',sans-serif;line-height:1.6}
     <p class="muted">© 2026 — المحتوى يكتمل تدريجيًا، بإشراف العلماء.</p>
   </div>
 </footer>
-<script src="app.js"></script>
+<script defer src="app.js"></script>
 <script>
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
   window.addEventListener('load', function () {
